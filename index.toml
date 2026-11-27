@@ -29,8 +29,8 @@ file = "mods/L_Enders_Cataclysm-3.31.jar"
 hash = "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362"
 
 [[files]]
-file = "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar"
-hash = "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+file = "mods/TerraBlender-forge-1.20.1-3.0.1.11.jar"
+hash = "63da472e55998162159ef3038ee9561bf5c23a4430e4155301cbecbf65d1e80a"
 
 [[files]]
 file = "mods/UndergroundBunkers-1.0.5-1.20.x-forge.jar"
@@ -61,8 +61,8 @@ file = "mods/cloth-config-11.1.136-forge.jar"
 hash = "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
 
 [[files]]
-file = "mods/collective-1.20.1-8.39.jar"
-hash = "594bc5d40f2a3fec1ad95732524f65e01a27ac2abeb9d59889cd9f01fd8db6cb"
+file = "mods/collective-1.20.1-8.88.jar"
+hash = "3aee63a5c09252bf5ac05bcba66ad91fbbd2ec2ef9fce6456ef5f339115f7b0a"
 
 [[files]]
 file = "mods/comforts-forge-6.4.0+1.20.1.jar"
@@ -81,10 +81,6 @@ file = "mods/curios-forge-5.14.1+1.20.1.jar"
 hash = "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
 
 [[files]]
-file = "mods/desolation-1.0.1-forge.jar"
-hash = "eb3a746bd0aeef4f93019c9e5ec6a8c71f8f9dd83c9f797bddd607bf3e2326f9"
-
-[[files]]
 file = "mods/ferritecore-6.0.1-forge.jar"
 hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
 
@@ -101,12 +97,12 @@ file = "mods/ftb-teams-forge-2001.3.2.jar"
 hash = "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
 
 [[files]]
-file = "mods/fusion-1.3.15b-forge-mc1.20.1.jar"
-hash = "10aa5a2e07f3e04f68925d1452765e0992029a20f2c0953fc62a70fc5bf6b50e"
+file = "mods/fusion-1.3.16-forge-mc1.20.1.jar"
+hash = "a146fe1ccc05715b5e6e3d732c48fcb0ab1698b372e725c23d900b5efa46f349"
 
 [[files]]
-file = "mods/geckolib-forge-1.20.1-4.8.4.jar"
-hash = "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+file = "mods/geckolib-forge-1.20.1-4.8.5.jar"
+hash = "385b8888d7c739f554e3aa33855aa7f8d5f984cbb484fabc82d94d38f2c478fa"
 
 [[files]]
 file = "mods/guardvillagers-1.20.1-1.6.19.jar"
@@ -117,12 +113,12 @@ file = "mods/iammusicplayer-forge-mc1.20-3.22.0-alpha.5.jar"
 hash = "f9b95352595882fc3f48d64656ed941e6fab8bdf24eab5769ae5ef05c9148802"
 
 [[files]]
-file = "mods/jei-1.20.1-forge-15.58.0.209.jar"
-hash = "e39f3794233d16455217984592744fa8eb350a5f898f1002ed721659b77fdd97"
+file = "mods/jei-1.20.1-forge-15.75.0.243.jar"
+hash = "05ae18a65e0855949d7c5c29d6c65d6e54829b9d28951dabf865015d61a98d3c"
 
 [[files]]
-file = "mods/lightmanscurrency-1.20.1-2.3.0.5.jar"
-hash = "d7527bfd0fb480e867e95a4504b278951a5e6b7857bf79c3a8ba7cb6fd2c50ab"
+file = "mods/lightmanscurrency-1.20.1-2.3.0.6.jar"
+hash = "cf232aedaa4ac553a9e5f2bd8571a10306bfcd39aff7e689d13cb1a0de636d1e"
 
 [[files]]
 file = "mods/lionfishapi-3.0.jar"
@@ -141,16 +137,20 @@ file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
 hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
 
 [[files]]
-file = "mods/moonlight-1.20-2.16.35-forge.jar"
-hash = "55e60e041318c5fabcb02d41e989db2c8b784ba7a991525fa461c6522a67719e"
+file = "mods/moonlight-1.20-2.16.39-forge.jar"
+hash = "b8488c5004906c8d16f764dd121eaf1c01c7ef614a3f8d6b029f05c9bbcd7754"
 
 [[files]]
 file = "mods/otyacraftengine-forge-mc1.20-3.7.0-alpha.2.jar"
 hash = "3b4488dffeb439e8216a4ae139ceb5b9419791f15ff550e55353c4e508cd3c53"
 
 [[files]]
-file = "mods/otyacraftengine-forge-mc1.20.1-3.7.0-1.20.1.jar"
-hash = "a7c86f15c909cc728b2e7986dc697f3aa89def7ea2cd01134981ebf0c750a6b8"
+file = "mods/otyacraftengine-forge-mc1.20.1-3.7.1-1.20.1.jar"
+hash = "08f7028d98c4d2fe5a40d9216b68a4faa9d01fa6a890ad3a6ad81a352588e24c"
+
+[[files]]
+file = "mods/polymorph-forge-0.49.11+1.20.1.jar"
+hash = "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a"
 
 [[files]]
 file = "mods/psg-5.7.0d-forge-1.20.1.jar"
@@ -165,28 +165,24 @@ file = "mods/rpgz-0.6.0-forge.jar"
 hash = "f59218676c35f4109c849a7cde650b22e6d2a86c213ab4ee3ab9cc065fff6c8b"
 
 [[files]]
-file = "mods/skinrestorer-2.11.0+1.20-forge.jar"
-hash = "74c14d49cbf6a882292cd14611c57c2567d627e43b022376b6736a18beef733f"
+file = "mods/skinrestorer-2.11.1+1.20-forge.jar"
+hash = "4388fdf3c2f2597cea3cde483164f389ce9701a4f27aac760f0e4e5a663038fc"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.20.1-3.26.3.2157.jar"
-hash = "3e6edbc721fbbca638044b0229a2ff0f683c612f590517c278b6998d85853375"
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar"
+hash = "b20930c71bc7f78df68289d8fa44299114687ae2b060a90e36d8f2a9494d742b"
 
 [[files]]
-file = "mods/sophisticatedcore-1.20.1-1.5.1.2335.jar"
-hash = "d9f02d479d49b2aeb606dfc0ff3bd43991229ca89c85585f9d3be9abf17a40cc"
+file = "mods/sophisticatedcore-1.20.1-1.5.41.2500.jar"
+hash = "fe69e53aa830be58033dbb85b48fbbfa5050b65185aa20b9dc1698338c26bd84"
 
 [[files]]
-file = "mods/tacz-1.20.1-1.1.8-hotfix.jar"
-hash = "9ed8ada1283ed7a793a70cc1b51c4a340f367ce84707e1a7b8cf21ee3d288d77"
+file = "mods/tacz-forge-1.20.1-1.2.0-hotfix.jar"
+hash = "6b26506e73cfbc8ad56c39d4da09b9463dfa7e23b8b13389b80354e526548f5d"
 
 [[files]]
-file = "mods/villagernames-1.20.1-8.5.jar"
-hash = "e941c7d5da09ee16ff1d7a99ac0a2651e6d6b1fa649ea4da19c5866128108e64"
-
-[[files]]
-file = "mods/worldedit-mod-7.2.15.jar"
-hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+file = "mods/villagernames-1.20.1-9.0.jar"
+hash = "06518a77ba4dafc7fe1466aa1ae7dc6aad837e15ce1a535a48d25f75bd7e6537"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar"

@@ -137,6 +137,10 @@ file = "mods/lootr-forge-1.20-0.7.35.94.jar"
 hash = "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
 
 [[files]]
+file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
+hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
+
+[[files]]
 file = "mods/moonlight-1.20-2.16.35-forge.jar"
 hash = "55e60e041318c5fabcb02d41e989db2c8b784ba7a991525fa461c6522a67719e"
 

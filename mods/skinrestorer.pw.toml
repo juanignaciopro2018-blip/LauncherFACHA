@@ -1,8 +1,0 @@
-name = "SkinRestorer"
-filename = "skinrestorer-2.11.0+1.20-forge.jar"
-side = "both"
-
-[download]
-url = "https://juanignaciopro2018-blip.github.io/LauncherFACHA/mods/skinrestorer-2.11.0+1.20-forge.jar"
-hash-format = "sha256"
-hash = "74C14D49CBF6A882292CD14611C57C2567D627E43B022376B6736A18BEEF733F"

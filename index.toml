@@ -5,6 +5,10 @@ file = "index.html.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "mods/Chunky-1.3.146.jar"
+hash = "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
+
+[[files]]
 file = "mods/Fallout Wasteland 1.20.1 Beta 3.8.1.jar"
 hash = "ced3c8a2fb902f60a98c3c9914e5f9d4ad070499644ef90a39f25420d594ace5"
 
@@ -37,33 +41,12 @@ file = "mods/automobility-0.4.2+1.20.1-forge.jar"
 hash = "4ea3933ee2a9ffed5b739bbbf8a8c974737fd59cb6517c61c54b3eae9465ff54"
 
 [[files]]
-file = "mods/awcapi-neoforge-1.20.1-1.0.2.jar"
-hash = "dafc56d8114b3ce3f29673ccbffdbfea7727925cc18f1d890de95adb941b64ae"
-
-[[files]]
 file = "mods/bagus_lib-1.20.1-5.6.1.jar"
 hash = "aeca001b9692235beb2a7c46cb110d55fc9ada0dbc8acff61dfa2f9e39158ffb"
 
 [[files]]
-file = "mods/berezka_api-1.2.9.7-forge-1.20.1.jar"
-hash = "31afade3aa460fc2bab025241edec98b35b45fffad576bfdae12df4f886f7bbd"
-
-[[files]]
-file = "mods/big_lost_city-1.0.1-forge-1.20.1.jar"
-hash = "adb106da24d02280218e3ae0839f10545996479b29c3aec40c8eaaf03e1235f2"
-
-[[files]]
 file = "mods/born_in_chaos_[Forge]1.20.1_1.7.5.jar"
 hash = "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d"
-
-[[files]]
-file = "mods/cataclysm_of_chaos-1.3.0-forge-1.20.1.jar"
-hash = "a8429b9f1d3a7de3d33e0f73011f83e8789a57122077660948da739b118228de"
-
-[[files]]
-file = "mods/chunky-pregenerator-forge.pw.toml"
-hash = "7d3fded0a343b2953e2a77fd1d2ed7abc547d7008f5b1b842546f28b8df1b802"
-metafile = true
 
 [[files]]
 file = "mods/cloth-config-11.1.136-forge.jar"
@@ -98,19 +81,16 @@ file = "mods/feasts_of_the_fallout-0.2.6-forge-1.20.1.jar"
 hash = "a990df17708ec968206373a1bbe1e833465a54a4f9a417f98ef4455a8347b7c5"
 
 [[files]]
-file = "mods/ftb-library-forge.pw.toml"
-hash = "efa75ee4aae90dea11316b6e61aecaf9433eeb3d0821f78b4eca41acbbd73e8f"
-metafile = true
+file = "mods/ftb-library-forge-2001.2.13.jar"
+hash = "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
 
 [[files]]
-file = "mods/ftb-quests-forge.pw.toml"
-hash = "7b2cc450f553b82439ae9422b8c2b4406dae1af3c48f7ce791a3576acff1d122"
-metafile = true
+file = "mods/ftb-quests-forge-2001.4.22.jar"
+hash = "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
 
 [[files]]
-file = "mods/ftb-teams-forge.pw.toml"
-hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
-metafile = true
+file = "mods/ftb-teams-forge-2001.3.2.jar"
+hash = "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
 
 [[files]]
 file = "mods/fusion-1.3.15b-forge-mc1.20.1.jar"
@@ -125,12 +105,12 @@ file = "mods/guardvillagers-1.20.1-1.6.19.jar"
 hash = "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
 
 [[files]]
-file = "mods/jei-1.20.1-forge-15.58.0.209.jar"
-hash = "e39f3794233d16455217984592744fa8eb350a5f898f1002ed721659b77fdd97"
+file = "mods/iammusicplayer-forge-mc1.20-3.22.0-alpha.5.jar"
+hash = "f9b95352595882fc3f48d64656ed941e6fab8bdf24eab5769ae5ef05c9148802"
 
 [[files]]
-file = "mods/kubejs-forge-2001.6.5-build.26.jar"
-hash = "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+file = "mods/jei-1.20.1-forge-15.58.0.209.jar"
+hash = "e39f3794233d16455217984592744fa8eb350a5f898f1002ed721659b77fdd97"
 
 [[files]]
 file = "mods/lightmanscurrency-1.20.1-2.3.0.5.jar"
@@ -141,10 +121,6 @@ file = "mods/lionfishapi-3.0.jar"
 hash = "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871"
 
 [[files]]
-file = "mods/lista_mods.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "mods/locatorbar-4.jar"
 hash = "5ad53f77fc064300f6646cecb00998808f6eb32bf96d9a2e5c56f6cff5faa9bf"
 
@@ -153,22 +129,16 @@ file = "mods/lootr-forge-1.20-0.7.35.94.jar"
 hash = "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
 
 [[files]]
-file = "mods/minevegas-casino.pw.toml"
-hash = "efb1e48cb8c39c82a3d7ccc8be61d46776d7c20e119dcfd228c9a01ecd73e27f"
-metafile = true
-
-[[files]]
-file = "mods/miyzas-locator-bar.pw.toml"
-hash = "7387047b625eb7a4bfeb8a4a4fe249d04ab63ae5bf66e29b6e5afc1c3e2f6672"
-metafile = true
-
-[[files]]
 file = "mods/moonlight-1.20-2.16.35-forge.jar"
 hash = "55e60e041318c5fabcb02d41e989db2c8b784ba7a991525fa461c6522a67719e"
 
 [[files]]
 file = "mods/ntgl-1.20.1-3.1.2.jar"
 hash = "5a4320d6271158a5a8fd7014208f451f2ac71af6c05634c5680eadb725ca6670"
+
+[[files]]
+file = "mods/otyacraftengine-forge-mc1.20-3.7.0-alpha.2.jar"
+hash = "3b4488dffeb439e8216a4ae139ceb5b9419791f15ff550e55353c4e508cd3c53"
 
 [[files]]
 file = "mods/otyacraftengine-forge-mc1.20.1-3.7.0-1.20.1.jar"
@@ -183,10 +153,6 @@ file = "mods/psg-5.7.0d-forge-1.20.1.jar"
 hash = "45a407a11cd7604af013fdd40a9cf7d52285472e6c164b8a5247b5bb0e0615c8"
 
 [[files]]
-file = "mods/rhino-forge-2001.2.3-build.10.jar"
-hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
-
-[[files]]
 file = "mods/riautomobility-1.0.3.jar"
 hash = "4a025672fdff6e9eeb4ba3136be84b8020ef80d35acb5ca7b15575f8c6145030"
 
@@ -195,21 +161,8 @@ file = "mods/rpgz-0.6.0-forge.jar"
 hash = "f59218676c35f4109c849a7cde650b22e6d2a86c213ab4ee3ab9cc065fff6c8b"
 
 [[files]]
-file = "mods/sa_decor-forge-1.20.1-1.0.3.jar"
-hash = "cd0fce65054568024a38e5dd5f4beecef2eb5cffe6c89257a7904920155f9a46"
-
-[[files]]
-file = "mods/sa_lib-forge-1.20.1-1.0.1.jar"
-hash = "6af72b4220eb3abfd1af403456cb8850e6eb0241aa0cc27fb6c8c4d4eb356ba0"
-
-[[files]]
 file = "mods/skinrestorer-2.11.0+1.20-forge.jar"
 hash = "74c14d49cbf6a882292cd14611c57c2567d627e43b022376b6736a18beef733f"
-
-[[files]]
-file = "mods/skinrestorer.pw.toml"
-hash = "8f4ae0a5198f650c762ce2ac00a4f6cd041dc943443ecc4ae551de4c6ebcdeed"
-metafile = true
 
 [[files]]
 file = "mods/sophisticatedbackpacks-1.20.1-3.26.3.2157.jar"
@@ -226,18 +179,6 @@ hash = "9ed8ada1283ed7a793a70cc1b51c4a340f367ce84707e1a7b8cf21ee3d288d77"
 [[files]]
 file = "mods/tacz_fallout-0.1.0.jar"
 hash = "21f891fddafe68af390dbf9ca9cf32c95157385a6d1c803eff7922d84e6463a8"
-
-[[files]]
-file = "mods/the_lost_city-1.5.0-forge-1.20.1.jar"
-hash = "5ce7071d8fb2089707c09acb59da66afc030a215b7dce2e925cca81ea9488384"
-
-[[files]]
-file = "mods/tsaz-1.1.0-forge.jar"
-hash = "723c826597f8c34fda1f68632a7694581646b5624414b0d4d59e8c703bb780b0"
-
-[[files]]
-file = "mods/unbound-forge-1.20.1-0.15.4.jar"
-hash = "f7cd2053e4b0d992ee3d5372142acb2e96ec8c972288c2001f6b641a5d77638b"
 
 [[files]]
 file = "mods/villagernames-1.20.1-8.5.jar"

@@ -9,12 +9,20 @@ file = "mods/Chunky-1.3.146.jar"
 hash = "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
 
 [[files]]
-file = "mods/Fallout Wasteland 1.20.1 Beta 3.8.1.jar"
-hash = "ced3c8a2fb902f60a98c3c9914e5f9d4ad070499644ef90a39f25420d594ace5"
+file = "mods/FallingTree-1.20.1-4.3.6.jar"
+hash = "3ecc00200276cf5f57e991232292c23c242f3bf32186ef7c7aa5df89d81677a7"
+
+[[files]]
+file = "mods/FarmersDelight-1.20.1-1.3.4.jar"
+hash = "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
 
 [[files]]
 file = "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar"
 hash = "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61"
+
+[[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.3.jar"
+hash = "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
 
 [[files]]
 file = "mods/L_Enders_Cataclysm-3.31.jar"
@@ -57,6 +65,10 @@ file = "mods/collective-1.20.1-8.39.jar"
 hash = "594bc5d40f2a3fec1ad95732524f65e01a27ac2abeb9d59889cd9f01fd8db6cb"
 
 [[files]]
+file = "mods/comforts-forge-6.4.0+1.20.1.jar"
+hash = "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c"
+
+[[files]]
 file = "mods/coroutil-forge-1.20.1-1.3.7.jar"
 hash = "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f"
 
@@ -73,12 +85,8 @@ file = "mods/desolation-1.0.1-forge.jar"
 hash = "eb3a746bd0aeef4f93019c9e5ec6a8c71f8f9dd83c9f797bddd607bf3e2326f9"
 
 [[files]]
-file = "mods/fallingtrees-forge-mc1.20-0.13.2-SNAPSHOT.jar"
-hash = "6b4853214c5cc156b187b86162df2db028c0ddcf90380fa1897068cde2622de1"
-
-[[files]]
-file = "mods/feasts_of_the_fallout-0.2.6-forge-1.20.1.jar"
-hash = "a990df17708ec968206373a1bbe1e833465a54a4f9a417f98ef4455a8347b7c5"
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
 
 [[files]]
 file = "mods/ftb-library-forge-2001.2.13.jar"
@@ -133,20 +141,12 @@ file = "mods/moonlight-1.20-2.16.35-forge.jar"
 hash = "55e60e041318c5fabcb02d41e989db2c8b784ba7a991525fa461c6522a67719e"
 
 [[files]]
-file = "mods/ntgl-1.20.1-3.1.2.jar"
-hash = "5a4320d6271158a5a8fd7014208f451f2ac71af6c05634c5680eadb725ca6670"
-
-[[files]]
 file = "mods/otyacraftengine-forge-mc1.20-3.7.0-alpha.2.jar"
 hash = "3b4488dffeb439e8216a4ae139ceb5b9419791f15ff550e55353c4e508cd3c53"
 
 [[files]]
 file = "mods/otyacraftengine-forge-mc1.20.1-3.7.0-1.20.1.jar"
 hash = "a7c86f15c909cc728b2e7986dc697f3aa89def7ea2cd01134981ebf0c750a6b8"
-
-[[files]]
-file = "mods/pandalib-forge-mc1.20-0.5.2-SNAPSHOT.jar"
-hash = "1595c586e9c3e7e9a455d23b1686cc82f8d9e11578efd86a10a7031995301390"
 
 [[files]]
 file = "mods/psg-5.7.0d-forge-1.20.1.jar"
@@ -175,10 +175,6 @@ hash = "d9f02d479d49b2aeb606dfc0ff3bd43991229ca89c85585f9d3be9abf17a40cc"
 [[files]]
 file = "mods/tacz-1.20.1-1.1.8-hotfix.jar"
 hash = "9ed8ada1283ed7a793a70cc1b51c4a340f367ce84707e1a7b8cf21ee3d288d77"
-
-[[files]]
-file = "mods/tacz_fallout-0.1.0.jar"
-hash = "21f891fddafe68af390dbf9ca9cf32c95157385a6d1c803eff7922d84e6463a8"
 
 [[files]]
 file = "mods/villagernames-1.20.1-8.5.jar"
